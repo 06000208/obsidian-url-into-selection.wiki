@@ -6,9 +6,9 @@ I'll likely make a PR when I'm satisfied with my changes, but that will be prett
 
 Notably not comprehensive of my plans, but will add things here whenever I notice or remember them
 
-- [ ] [Improve ctrl+v hotkey behavior](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issue-892074128)
+- [ ] Improve ctrl+v hotkey behavior (issues [#22](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issue-892074128) and [#25](https://github.com/denolehov/obsidian-url-into-selection/issues/25))
 - [ ] Add settings toggles for the core functionality: pasting links on text & addding text to links
-  - [ ] [Don't run link generation when pasting over links](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issuecomment-873312703)
+- [ ] [Don't run link generation when pasting over existing links](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issuecomment-873312703)
 - [ ] Improve url parsing & fallback regular expression
   - Note the [default fallback](https://github.com/06000208/obsidian-url-into-selection/blob/bced5469fa99afcad31b2501ea089f682a36ddbd/src/setting.ts#L18) mentioned [here](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issuecomment-841871441) may be the source of issues with url parsing
 
