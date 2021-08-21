@@ -1,6 +1,6 @@
-Personal fork for personal reasons (optimization, minor changes, fixing things with the url parsing, more settings) and I didn't want to bother the original author with a lot of issues :p
+Personal fork for personal reasons (code linting, optimization, minor changes, fixing things with the url parsing, more settings), and I didn't want to bother the original author with a lot of issues :p
 
-I'll likely make a PR when I'm satisfied with my changes
+I'll likely make a PR when I'm satisfied with my changes, but don't expect one any time soon.
 
 ## Resources
 
