@@ -1,6 +1,21 @@
 Personal fork for personal reasons (code linting, optimization, minor changes, fixing things with the url parsing, more settings), and I didn't want to bother the original author with a lot of issues :p
 
-I'll likely make a PR when I'm satisfied with my changes, but don't expect one any time soon.
+I'll likely make a PR when I'm satisfied with my changes, but that will be pretty far off, as I'm working on other projects at the moment
+
+## Todo
+
+Notably not comprehensive of my plans, but will add things here whenever I notice or remember them
+
+- [ ] [Add settings toggle for ctrl+v](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issue-892074128)
+- [ ] Add settings toggles for the core functionality: pasting links on text & addding text to links
+  - [ ] [Don't run link generation when pasting over links](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issuecomment-873312703)
+- [ ] Improve url parsing & fallback regular expression
+  - Note the [default fallback](https://github.com/06000208/obsidian-url-into-selection/blob/bced5469fa99afcad31b2501ea089f682a36ddbd/src/setting.ts#L18) mentioned [here](https://github.com/denolehov/obsidian-url-into-selection/issues/22#issuecomment-841871441) may be the source of issues with url parsing
+
+The following is a list of non-urls that should fail parsing when pasted on text, but don't
+
+- `<% tp.file.cursor() %>`
+- `test test.test`
 
 ## Resources
 
