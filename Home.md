@@ -1,4 +1,4 @@
-Personal fork for stuff I wanted to do with the plugin (code linting, optimization, minor changes, fixing things with the url parsing, more settings), and I didn't want to bother the original author with a lot of issues :p
+Personal fork of [denolehov/obsidian-url-into-selection](https://github.com/denolehov/obsidian-url-into-selection) for stuff I wanted to do with the plugin (code linting, optimization, minor changes, fixing things with the url parsing, more settings), and I didn't want to bother the original author with a lot of issues :p
 
 I'll probably make a PR when I'm satisfied with my changes, but don't expect one soon as I'm working on other projects at the moment
 
