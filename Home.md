@@ -16,6 +16,8 @@ The following is a list of non-urls that should fail parsing when pasted on text
 
 - `<% tp.file.cursor() %>`
 - `test test.test`
+- `test:test`
+- `date:gggg-[W]ww`
 
 ## Resources
 
